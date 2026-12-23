@@ -1,4 +1,4 @@
-# aurora-kernel-WSL2-debian-v4
+# aurora-kernel-WSL2-debian-v4-7.4
 
 ![Aurora Silicon Debian Kernel Port MAIN](https://github.com/Locietta/xanmod-kernel-WSL2/actions/workflows/MAIN.yml/badge.svg?branch=main)
 ![Aurora Silicon Debian Kernel Port LTS](https://github.com/Locietta/xanmod-kernel-WSL2/actions/workflows/LTS.yml/badge.svg?branch=main)
@@ -12,7 +12,7 @@ An **unofficial** [Aurora Silicon](https://github.com/aurora-silicon/linux) kern
 - **Automated builds** via GitHub Actions (always up-to-date)
 - **Multiple CPU-optimized variants** (x64v2, x64v3, Skylake, Zen3)
 - **Aurora Silicon Debian Aurora Kernel Ported**
-- **Linux 7.3 Base**
+- **Linux 7.4 Base**
 
 ## Usage
 
