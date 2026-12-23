@@ -16,8 +16,8 @@ jobs:
 
     env:
       KERNEL_REPO: https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git
-      KERNEL_TAG: v7.3
-      KERNEL_BRANCH: aurora-debian-v4-7.3.0
+      KERNEL_TAG: v7.4
+      KERNEL_BRANCH: aurora-debian-v4-7.4.0
       KERNEL_DIR: kernel-source
       CONFIG_FILE: configs/config-wsl.MAIN
 
